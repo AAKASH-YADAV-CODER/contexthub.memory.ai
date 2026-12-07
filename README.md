@@ -118,6 +118,15 @@ See [`docs/WEEK4.md`](./docs/WEEK4.md) for LinkedIn post draft + first OSS PR ti
 
 ---
 
+## Testing
+
+| Doc | Purpose |
+|-----|---------|
+| [`docs/TEST-PLAN.md`](./docs/TEST-PLAN.md) | Product purpose + how to test deeply |
+| [`docs/TEST-CASES.md`](./docs/TEST-CASES.md) | Printable Pass/Fail run sheet |
+
+---
+
 ## Project map
 
 | Path | Purpose |
