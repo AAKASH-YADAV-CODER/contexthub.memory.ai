@@ -120,9 +120,15 @@ See [`docs/WEEK4.md`](./docs/WEEK4.md) for LinkedIn post draft + first OSS PR ti
 
 ## Testing
 
+```bash
+npm test          # watch mode
+npm run test:run  # CI / one-shot
+```
+
 | Doc | Purpose |
 |-----|---------|
-| [`docs/TEST-PLAN.md`](./docs/TEST-PLAN.md) | Product purpose + how to test deeply |
+| [`docs/HOW-TO-WRITE-TESTS.md`](./docs/HOW-TO-WRITE-TESTS.md) | How to add unit tests yourself |
+| [`docs/TEST-PLAN.md`](./docs/TEST-PLAN.md) | Product purpose + deep manual testing |
 | [`docs/TEST-CASES.md`](./docs/TEST-CASES.md) | Printable Pass/Fail run sheet |
 
 ---

@@ -200,3 +200,5 @@ Do these eight steps in order. If all pass, the product’s core promise is inta
 | [WEEK12.md](./WEEK12.md) | Replay + deploy |
 
 For a printable run sheet with empty result columns only, see [TEST-CASES.md](./TEST-CASES.md).
+
+To add **automated unit tests**, see [HOW-TO-WRITE-TESTS.md](./HOW-TO-WRITE-TESTS.md) and run `npm run test:run`.
